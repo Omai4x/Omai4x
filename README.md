@@ -10,6 +10,12 @@
   <img alt="Emmanuel Okechukwu" src="https://raw.githubusercontent.com/Omai4x/Omai4x/main/dark.svg">
 </picture>
 
+<p align="center">
+  <strong>Emmanuel Okechukwu</strong> · full-stack developer and designer in Cotonou, Benin, and founder of NeoWeb Services.<br/>
+  Lead developer at Techlix Inc and Glitch &amp; Gloom Studios. Websites, mobile apps and the platforms behind them.<br/>
+  <a href="https://emmanuelokechukwu.online">emmanuelokechukwu.online</a>
+</p>
+
 <!-- ===== GITHUB STATS ===== -->
 <div align="center">
 
@@ -53,13 +59,14 @@
 <br/>
 <div align="center">
 
-<!-- LinkedIn badge DISABLED until a real handle is provided. To enable, replace
-     YOUR-LINKEDIN with the part after /in/ in your profile URL and uncomment.
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+<a href="https://emmanuelokechukwu.online">
+  <img src="https://img.shields.io/badge/Website-070B16?style=for-the-badge&logo=googlechrome&logoColor=22D3EE&labelColor=070B16" alt="Website" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/emmanuel-okechukwu-05878a289">
   <img src="https://img.shields.io/badge/LinkedIn-070B16?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=070B16" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
--->
 <a href="mailto:emmanuelokechukwu291@gmail.com">
   <img src="https://img.shields.io/badge/Email-070B16?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=070B16" alt="Email" />
 </a>
